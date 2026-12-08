@@ -12,8 +12,8 @@ dependencies = [
   "mutagen>=1.47",
   "requests>=2.31",
   "rich>=13.7",
-  "yt-dlp>=2024.12.13",
-  "yt-dlp-ejs",
+  "yt-dlp>=2026.12.6",
+  "yt-dlp-ejs>=0.9.0",
   "ytmusicapi>=1.8",
   "websocket-client>=1.8",
 ]

@@ -153,13 +153,13 @@ def fetch_metadata(vid: str) -> dict:
 
 
 def apply_session(opts: dict) -> None:
-    """Attach the saved session; premium streams need it + the web client."""
+    """Attach the saved session; premium streams need it + the web_music client."""
     if config.SESSION_BROWSER:
         opts["cookiesfrombrowser"] = (config.SESSION_BROWSER,)
-        opts["extractor_args"] = {"youtube": {"player_client": ["web"]}}
+        opts["extractor_args"] = {"youtube": {"player_client": ["web_music"]}}
         return
     if config.SESSION_COOKIES:
-        opts["extractor_args"] = {"youtube": {"player_client": ["web"]}}
+        opts["extractor_args"] = {"youtube": {"player_client": ["web_music"]}}
 
 
 def new_ydl(opts: dict) -> yt_dlp.YoutubeDL:
